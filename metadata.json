@@ -1,0 +1,6 @@
+{
+  "name": "TerraPlots",
+  "description": "Land and plot marketplace with interactive map search, Sq. Yard calculator, lead capture, landowner listing submission, and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
